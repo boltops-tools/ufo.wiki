@@ -1,1 +1,1 @@
-Run the acceptance tests. See: [.cody/README.md](.cody/README.md)
+Run the acceptance tests. See: [.cody/README.md](https://github.com/boltops-tools/ufo/blob/master/.cody/README.md)
